@@ -8,7 +8,7 @@
 </svelte:head>
 
 <main class="settings-page">
-  <a class="text-link" href={resolve("/")}>← Back to discovery</a>
+  <a class="text-link" href={resolve('/')}>← Back to discovery</a>
   <p class="section-kicker">SOURCE CONFIGURATION</p>
   <h1>Provider settings<span class="muted-dot">.</span></h1>
   <p class="settings-intro">Manage the source integrations used by your WatchMovie catalogue.</p>

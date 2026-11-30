@@ -62,7 +62,7 @@
 <div class="app-shell">
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="topbar">
-    <a class="brand" href={resolve("/")} aria-label="WatchMovie home">
+    <a class="brand" href={resolve('/')} aria-label="WatchMovie home">
       <span class="brand-mark" aria-hidden="true">W</span>
       <span>watch<span class="brand-light">movie</span></span>
     </a>
@@ -228,7 +228,7 @@
           source.
         </p>
       </div>
-      <a href={resolve("/settings/providers")} class="outline-button"
+      <a href={resolve('/settings/providers')} class="outline-button"
         >Manage providers <span aria-hidden="true">↗</span></a
       >
     </section>
