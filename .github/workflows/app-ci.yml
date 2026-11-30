@@ -3,6 +3,7 @@ name: App CI
 on:
   pull_request:
     paths:
+      - "README.md"
       - "src/**"
       - "static/**"
       - "docs/**"
