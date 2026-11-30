@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { resolve } from '$app/paths';
   import type { PageData } from './$types';
 
   let { data }: { data: PageData } = $props();
@@ -10,7 +11,7 @@
 </svelte:head>
 
 <main class="detail-page">
-  <a class="text-link" href="/">← Back to discovery</a>
+  <a class="text-link" href={resolve("/")}>← Back to discovery</a>
   <div class="detail-layout">
     <div class={'detail-art poster poster-' + data.title.artworkTone} aria-hidden="true">
       <span class="poster-index">WATCHMOVIE ORIGINAL CATALOGUE</span>
@@ -32,7 +33,7 @@
           </p>
         </div>
       </div>
-      <a href="/settings/providers" class="outline-button"
+      <a href={resolve("/settings/providers")} class="outline-button"
         >Manage providers <span aria-hidden="true">↗</span></a
       >
     </section>
