@@ -14,8 +14,7 @@ on:
       - "prettier.config.js"
       - ".github/workflows/app-ci.yml"
   push:
-    branches:
-      - main
+    branches: [main]
     paths:
       - "src/**"
       - "static/**"
@@ -40,26 +39,13 @@ jobs:
     name: Type, lint, test and build
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
-
-      - name: Install locked dependencies
-        run: npm ci
-
-      - name: Check Svelte and TypeScript
-        run: npm run check
-
-      - name: Check formatting and lint
-        run: npm run lint
-
-      - name: Run unit tests
-        run: npm test
-
-      - name: Build application
-        run: npm run build
+      - run: npm ci
+      - run: npm run check
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build

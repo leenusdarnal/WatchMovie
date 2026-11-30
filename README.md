@@ -1,30 +1,56 @@
 # WatchMovie
 
-A web application for discovering and playing media from user-configured, authorized streaming sources.
+A responsive discovery and watchlist interface for movies and series, with a modular architecture for user-configured, authorized media sources.
 
-## Project status
+## Current scaffold
 
-The repository is at the documentation and architecture stage. The initial implementation plan separates catalogue metadata, source discovery, stream resolution, transport, and browser playback.
+- SvelteKit with Svelte 5 and TypeScript.
+- Vite and Tailwind CSS v4.
+- Cinema-inspired dark discovery interface.
+- Search across the local sample catalogue.
+- Movie/series filters and an in-memory watchlist.
+- Server-rendered title detail route with statically enumerated sample titles.
+- Provider settings placeholder, intentionally not connected to upstream services.
+- ESLint, Prettier, Svelte/TypeScript checks, Vitest and GitHub Actions CI.
 
-## Planned capabilities
+The sample catalogue uses fictional titles and CSS artwork treatments. It is UI fixture data, not a real metadata feed or streaming catalogue.
 
-- Movie and series catalogue with canonical metadata identifiers.
-- Pluggable source-provider registry, beginning with a Torrentio-compatible adapter.
-- A normalized stream-candidate model and source selection interface.
-- Browser playback for compatible HTTP/HLS streams, with byte-range seeking where supported.
-- Subtitle and audio-track selection where supplied by the media stream.
-- Provider health checks, timeouts, and graceful failure isolation.
-- Security controls for user-configured provider URLs and credentials.
+## Requirements
 
-## Important scope
-
-WatchMovie is intended to work with content and sources users are authorized to access. It will not bypass DRM, subscription controls, or other access restrictions. Provider support is subject to applicable law and each provider's terms.
-
-## Documentation
-
-- [Architecture](docs/ARCHITECTURE.md)
-- [Implementation roadmap](docs/IMPLEMENTATION_ROADMAP.md)
+- Node.js 22 (CI runtime).
+- npm.
 
 ## Development
 
-Implementation choices such as the backend runtime, database, deployment target, and streaming transport will be finalized against the requirements and operational constraints before those components are built.
+```sh
+npm ci
+npm run dev
+```
+
+## Quality checks
+
+```sh
+npm run check
+npm run lint
+npm test
+npm run build
+```
+
+## Project structure
+
+- `src/routes` — file-based application routes.
+- `src/lib/catalogue` — typed media catalogue model and search helpers.
+- `src/app.css` — global Cinema theme and responsive styles.
+- `.github/workflows/app-ci.yml` — application checks on relevant pull requests and pushes to main.
+
+## Architecture boundaries
+
+Provider adapters, credentials, database connections and playback session creation must remain server-only. The browser receives validated, minimal DTOs rather than credentials or raw provider responses. User-configured endpoints must be protected against SSRF, unsafe redirects, oversized responses and abusive request rates.
+
+The application is intended for sources and media users are authorized to access. It does not bypass DRM, paywalls, subscriptions or other access controls.
+
+## Deployment
+
+The scaffold uses `adapter-auto` while the deployment target is evaluated. If Cloudflare Workers is selected, replace it with `@sveltejs/adapter-cloudflare` and validate bindings, runtime compatibility and the real deployment build before release.
+
+See the `docs/` directory for architecture, roadmap, design, player requirements and framework guidance.
