@@ -28,6 +28,7 @@ WatchMovie is intended to work with content and sources users are authorized to 
 - [Frontend guidelines](docs/FRONTEND_GUIDELINES.md)
 - [Modern Web Guidance](docs/MODERN_WEB_GUIDANCE.md)
 - [Design tokens](docs/DESIGN_TOKENS.json)
+- [SvelteKit baseline](docs/SVELTEKIT_BASELINE.md)
 
 ## Development
 
