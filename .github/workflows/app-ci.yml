@@ -47,9 +47,12 @@ jobs:
       - name: Resolve npm dependencies and create lockfile
         run: npm install --package-lock-only --no-audit --no-fund
 
+      - name: Install locked dependency tree
+        run: npm ci --no-audit --no-fund
+
       - name: Apply repository formatting and commit lockfile
         run: |
-          npx prettier --write .
+          npm exec prettier -- --write .
           git add -A
           if ! git diff --cached --quiet; then
             git config user.name "github-actions[bot]"
@@ -57,9 +60,6 @@ jobs:
             git commit -m "chore: format source and add npm lockfile"
             git push
           fi
-
-      - name: Install locked dependency tree
-        run: npm ci --no-audit --no-fund
 
       - name: Check Svelte and TypeScript
         run: npm run check
