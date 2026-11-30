@@ -24,6 +24,10 @@ WatchMovie is intended to work with content and sources users are authorized to 
 
 - [Architecture](docs/ARCHITECTURE.md)
 - [Implementation roadmap](docs/IMPLEMENTATION_ROADMAP.md)
+- [Player experience specification](docs/PLAYER_EXPERIENCE.md)
+- [Frontend guidelines](docs/FRONTEND_GUIDELINES.md)
+- [Modern Web Guidance](docs/MODERN_WEB_GUIDANCE.md)
+- [Design tokens](docs/DESIGN_TOKENS.json)
 
 ## Development
 
