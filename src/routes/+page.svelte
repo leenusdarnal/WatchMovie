@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import { resolve } from '$app/paths';
   import { catalogue, searchCatalogue } from '#lib/catalogue/catalogue.js';
   import {
     parseWatchlist,
@@ -61,12 +62,12 @@
 <div class="app-shell">
   <a class="skip-link" href="#main-content">Skip to content</a>
   <header class="topbar">
-    <a class="brand" href="/" aria-label="WatchMovie home">
+    <a class="brand" href={resolve("/")} aria-label="WatchMovie home">
       <span class="brand-mark" aria-hidden="true">W</span>
       <span>watch<span class="brand-light">movie</span></span>
     </a>
     <nav aria-label="Primary navigation" class="desktop-nav">
-      {#each ['Discover', 'Movies', 'Series', 'Watchlist'] as item}
+      {#each ['Discover', 'Movies', 'Series', 'Watchlist'] as item (item)}
         <button
           class:active={activeNav === item}
           class="nav-link"
@@ -182,7 +183,7 @@
           {#each visibleTitles as title, i (title.id)}
             <article class="title-card">
               <a
-                href={'/titles/' + title.id}
+                href={resolve('/titles/[id]', { id: title.id })}
                 class="poster-link"
                 aria-label={'View details for ' + title.title}
               >
@@ -227,7 +228,7 @@
           source.
         </p>
       </div>
-      <a href="/settings/providers" class="outline-button"
+      <a href={resolve("/settings/providers")} class="outline-button"
         >Manage providers <span aria-hidden="true">↗</span></a
       >
     </section>
