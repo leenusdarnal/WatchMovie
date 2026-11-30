@@ -21,6 +21,7 @@ The application scaffold has been updated to the SvelteKit 3 generation.
 SvelteKit 3 moves configuration to the sveltekit() plugin in vite.config.ts, removes svelte.config.js, and changes the standard library alias from $lib to #lib. See the migration guide before using older SvelteKit examples.
 
 Official references:
+
 - https://svelte.dev/blog/sveltekit-3-is-here
 - https://svelte.dev/docs/kit/migrating-to-sveltekit-3
 
@@ -101,7 +102,6 @@ GroupTube is a synchronized YouTube watch-together product, while embedz is an e
 - [ ] Verify the chosen deployment adapter with a real deployment build.
 - [ ] Add shadcn-svelte components only when the corresponding accessible interaction is implemented.
 - [ ] Add Sentry only after privacy-safe telemetry requirements are approved.
-
 
 ## Current dependency-resolution correction
 

@@ -26,10 +26,15 @@
         <span aria-hidden="true">◈</span>
         <div>
           <strong>Sources are not connected yet</strong>
-          <p>Provider discovery and playback will be added in a later implementation phase. This demo catalogue contains fictional sample titles.</p>
+          <p>
+            Provider discovery and playback will be added in a later implementation phase. This demo
+            catalogue contains fictional sample titles.
+          </p>
         </div>
       </div>
-      <a href="/settings/providers" class="outline-button">Manage providers <span aria-hidden="true">↗</span></a>
+      <a href="/settings/providers" class="outline-button"
+        >Manage providers <span aria-hidden="true">↗</span></a
+      >
     </section>
   </div>
 </main>
@@ -82,10 +87,23 @@
     background: #1a1713;
     color: var(--accent-soft);
   }
-  .detail-notice strong { font-size: 12px; }
-  .detail-notice p { margin: 6px 0 0; color: #a7a19b; font-size: 11px; line-height: 1.6; }
+  .detail-notice strong {
+    font-size: 12px;
+  }
+  .detail-notice p {
+    margin: 6px 0 0;
+    color: #a7a19b;
+    font-size: 11px;
+    line-height: 1.6;
+  }
   @media (max-width: 650px) {
-    .detail-layout { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-    .detail-art { width: min(68%, 300px); margin: 0 auto; }
+    .detail-layout {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 28px;
+    }
+    .detail-art {
+      width: min(68%, 300px);
+      margin: 0 auto;
+    }
   }
 </style>
