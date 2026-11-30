@@ -1,19 +1,43 @@
 <script lang="ts">
+  import { onMount } from 'svelte';
   import { catalogue, searchCatalogue } from '#lib/catalogue/catalogue';
+  import { parseWatchlist, serializeWatchlist, WATCHLIST_STORAGE_KEY } from '#lib/catalogue/watchlist';
 
   let query = $state('');
   let activeNav = $state('Discover');
   let savedTitles = $state<string[]>([]);
+  let storageReady = $state(false);
   let results = $derived(searchCatalogue(query));
   let visibleTitles = $derived(
     activeNav === 'Watchlist'
-      ? catalogue.filter((title) => savedTitles.includes(title.id))
+      ? results.filter((title) => savedTitles.includes(title.id))
       : activeNav === 'Movies'
         ? results.filter((title) => title.kind === 'movie')
         : activeNav === 'Series'
           ? results.filter((title) => title.kind === 'series')
           : results
   );
+
+  onMount(() => {
+    try {
+      const knownIds = new Set(catalogue.map((title) => title.id));
+      savedTitles = parseWatchlist(window.localStorage.getItem(WATCHLIST_STORAGE_KEY)).filter((id) =>
+        knownIds.has(id)
+      );
+    } catch {
+      savedTitles = [];
+    }
+    storageReady = true;
+  });
+
+  $effect(() => {
+    if (!storageReady) return;
+    try {
+      window.localStorage.setItem(WATCHLIST_STORAGE_KEY, serializeWatchlist(savedTitles));
+    } catch {
+      // Keep the watchlist usable for this session when browser storage is unavailable.
+    }
+  });
 
   function toggleSaved(id: string) {
     savedTitles = savedTitles.includes(id)
@@ -36,7 +60,7 @@
     </a>
     <nav aria-label="Primary navigation" class="desktop-nav">
       {#each ['Discover', 'Movies', 'Series', 'Watchlist'] as item}
-        <button class:active={activeNav === item} class="nav-link" aria-current={activeNav === item ? 'page' : undefined} onclick={() => (activeNav = item)}>
+        <button class:active={activeNav === item} class="nav-link" aria-pressed={activeNav === item} onclick={() => (activeNav = item)}>
           {item}
           {#if item === 'Watchlist' && savedTitles.length > 0}<span class="nav-count">{savedTitles.length}</span>{/if}
         </button>
@@ -84,7 +108,7 @@
           <p class="section-kicker">A GOOD PLACE TO START</p>
           <h2 id="popular-title">{query ? 'Search results' : activeNav === 'Watchlist' ? 'Saved for later' : activeNav === 'Discover' ? 'Popular right now' : activeNav}<span class="muted-dot">.</span></h2>
         </div>
-        <span class="result-count">{visibleTitles.length} TITLES</span>
+        <span class="result-count" aria-live="polite" aria-atomic="true">{visibleTitles.length} TITLES</span>
       </div>
       {#if visibleTitles.length === 0}
         <div class="empty-state">
