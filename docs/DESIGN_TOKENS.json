@@ -1,0 +1,462 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "$description": "Cinema design tokens, exported from Better Design.",
+  "background": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "oklch",
+      "components": [
+        0.1417,
+        0.0044,
+        285.81999999999994
+      ],
+      "hex": "#09090b"
+    }
+  },
+  "foreground": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "oklch",
+      "components": [
+        1,
+        0,
+        0
+      ],
+      "hex": "#ffffff"
+    }
+  },
+  "card": {
+    "DEFAULT": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.1763,
+          0.0058,
+          285.78999999999996
+        ],
+        "hex": "#101013"
+      }
+    },
+    "foreground": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.9848,
+          0,
+          0
+        ],
+        "hex": "#fafafa"
+      }
+    }
+  },
+  "popover": {
+    "DEFAULT": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.1641,
+          0.0064,
+          285.68000000000006
+        ],
+        "hex": "#0e0e11"
+      }
+    },
+    "foreground": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          1,
+          0,
+          0
+        ],
+        "hex": "#ffffff"
+      }
+    }
+  },
+  "primary": {
+    "DEFAULT": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          1,
+          0,
+          0
+        ],
+        "hex": "#ffffff"
+      }
+    },
+    "foreground": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.1417,
+          0.0044,
+          285.81999999999994
+        ],
+        "hex": "#09090b"
+      }
+    }
+  },
+  "secondary": {
+    "DEFAULT": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.2323,
+          0.0058,
+          285.94000000000005
+        ],
+        "hex": "#1d1d20"
+      }
+    },
+    "foreground": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.7652,
+          0,
+          0
+        ],
+        "hex": "#b3b3b3"
+      }
+    }
+  },
+  "muted": {
+    "DEFAULT": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.2531,
+          0.0067,
+          285.9100000000001
+        ],
+        "hex": "#222226"
+      }
+    },
+    "foreground": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.6255,
+          0.0171,
+          285.9
+        ],
+        "hex": "#868692"
+      }
+    }
+  },
+  "accent": {
+    "DEFAULT": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.2734,
+          0.0075,
+          285.9
+        ],
+        "hex": "#27272b"
+      }
+    },
+    "foreground": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.9848,
+          0,
+          0
+        ],
+        "hex": "#fafafa"
+      }
+    }
+  },
+  "destructive": {
+    "DEFAULT": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.5786,
+          0.2137,
+          27.170000000000016
+        ],
+        "hex": "#dc2828"
+      }
+    },
+    "foreground": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          1,
+          0,
+          0
+        ],
+        "hex": "#ffffff"
+      }
+    }
+  },
+  "success": {
+    "DEFAULT": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.579,
+          0.158,
+          150
+        ],
+        "hex": "#059343"
+      }
+    },
+    "foreground": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.142,
+          0.004,
+          285.79999999999995
+        ],
+        "hex": "#09090b"
+      }
+    }
+  },
+  "warning": {
+    "DEFAULT": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.719,
+          0.15,
+          75
+        ],
+        "hex": "#da940a"
+      }
+    },
+    "foreground": {
+      "$type": "color",
+      "$value": {
+        "colorSpace": "oklch",
+        "components": [
+          0.142,
+          0.004,
+          285.79999999999995
+        ],
+        "hex": "#09090b"
+      }
+    }
+  },
+  "border": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "oklch",
+      "components": [
+        0.2747,
+        0.006,
+        286
+      ],
+      "hex": "#27272a"
+    }
+  },
+  "input": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "oklch",
+      "components": [
+        0.2102,
+        0.006,
+        285.87
+      ],
+      "hex": "#18181b"
+    }
+  },
+  "ring": {
+    "$type": "color",
+    "$value": {
+      "colorSpace": "oklch",
+      "components": [
+        1,
+        0,
+        0
+      ],
+      "hex": "#ffffff"
+    }
+  },
+  "radius": {
+    "DEFAULT": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0.75,
+        "unit": "rem"
+      }
+    },
+    "sm": {
+      "$value": "calc(var(--radius) - 0.25rem)"
+    },
+    "md": {
+      "$value": "calc(var(--radius) - 0.125rem)"
+    },
+    "lg": {
+      "$value": "var(--radius)"
+    },
+    "xl": {
+      "$value": "calc(var(--radius) + 0.25rem)"
+    }
+  },
+  "chart": {
+    "1": {
+      "$value": "var(--primary)"
+    },
+    "2": {
+      "$value": "oklch(from var(--primary) calc(l - 0.09) calc(c * 0.92) h)"
+    },
+    "3": {
+      "$value": "oklch(from var(--primary) calc(l - 0.18) calc(c * 0.84) h)"
+    },
+    "4": {
+      "$value": "oklch(from var(--primary) calc(l - 0.27) calc(c * 0.76) h)"
+    },
+    "5": {
+      "$value": "oklch(from var(--primary) calc(l - 0.36) calc(c * 0.68) h)"
+    }
+  },
+  "transition": {
+    "duration": {
+      "fast": {
+        "$type": "duration",
+        "$value": {
+          "value": 180,
+          "unit": "ms"
+        }
+      },
+      "base": {
+        "$type": "duration",
+        "$value": {
+          "value": 240,
+          "unit": "ms"
+        }
+      },
+      "slow": {
+        "$type": "duration",
+        "$value": {
+          "value": 300,
+          "unit": "ms"
+        }
+      }
+    }
+  },
+  "ease": {
+    "out": {
+      "$type": "cubicBezier",
+      "$value": [
+        0.19,
+        1,
+        0.22,
+        1
+      ]
+    },
+    "in": {
+      "out": {
+        "$type": "cubicBezier",
+        "$value": [
+          0.77,
+          0,
+          0.175,
+          1
+        ]
+      },
+      "DEFAULT": {
+        "$type": "cubicBezier",
+        "$value": [
+          0.895,
+          0.03,
+          0.685,
+          0.22
+        ]
+      }
+    }
+  },
+  "default": {
+    "transition": {
+      "duration": {
+        "$value": "var(--transition-duration-fast)"
+      },
+      "timing": {
+        "function": {
+          "$value": "var(--ease-out)"
+        }
+      }
+    }
+  },
+  "ai": {
+    "label": {
+      "DEFAULT": {
+        "$value": "var(--muted)"
+      },
+      "foreground": {
+        "$value": "var(--foreground)"
+      }
+    }
+  },
+  "layout": {
+    "density": {
+      "DEFAULT": {
+        "$value": "comfortable"
+      },
+      "source": {
+        "$value": "design-system"
+      }
+    },
+    "sidebar": {
+      "$value": "calc(var(--spacing, 0.25rem) * 56)"
+    },
+    "inset": {
+      "$value": "calc(var(--spacing, 0.25rem) * 6)"
+    },
+    "section": {
+      "gap": {
+        "$value": "calc(var(--spacing, 0.25rem) * 8)"
+      }
+    },
+    "column": {
+      "gap": {
+        "$value": "calc(var(--spacing, 0.25rem) * 4)"
+      }
+    },
+    "card": {
+      "padding": {
+        "$value": "calc(var(--spacing, 0.25rem) * 5)"
+      }
+    }
+  },
+  "font": {
+    "sans": {
+      "$type": "fontFamily",
+      "$value": [
+        "var(--font-geist-sans)",
+        "ui-sans-serif",
+        "system-ui",
+        "-apple-system",
+        "BlinkMacSystemFont",
+        "Segoe UI",
+        "Roboto",
+        "Helvetica Neue",
+        "Arial",
+        "sans-serif"
+      ]
+    }
+  }
+}
