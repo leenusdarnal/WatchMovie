@@ -19,6 +19,7 @@ on:
   push:
     branches: [main, feat/sveltekit-app-scaffold]
     paths:
+      - "README.md"
       - "src/**"
       - "static/**"
       - "docs/**"
