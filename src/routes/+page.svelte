@@ -235,7 +235,7 @@
   </main>
 
   <footer class="site-footer">
-    <a class="brand footer-brand" href="/"
+    <a class="brand footer-brand" href={resolve("/")}
       ><span class="brand-mark" aria-hidden="true">W</span><span
         >watch<span class="brand-light">movie</span></span
       ></a
