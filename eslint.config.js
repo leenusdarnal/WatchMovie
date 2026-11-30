@@ -3,7 +3,6 @@ import globals from 'globals';
 import ts from 'typescript-eslint';
 import svelte from 'eslint-plugin-svelte';
 import { defineConfig } from 'eslint/config';
-import svelteConfig from './svelte.config.js';
 
 export default defineConfig(
   { ignores: ['.svelte-kit/**', 'build/**', 'dist/**', 'node_modules/**', 'coverage/**'] },
@@ -12,17 +11,10 @@ export default defineConfig(
   ...svelte.configs.recommended,
   {
     files: ['**/*.{js,ts,svelte}'],
-    languageOptions: {
-      globals: { ...globals.browser, ...globals.node }
-    }
+    languageOptions: { globals: { ...globals.browser, ...globals.node } }
   },
   {
     files: ['**/*.svelte'],
-    languageOptions: {
-      parserOptions: {
-        parser: ts.parser,
-        svelteConfig
-      }
-    }
+    languageOptions: { parserOptions: { parser: ts.parser } }
   }
 );

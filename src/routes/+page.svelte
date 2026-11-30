@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { catalogue, searchCatalogue } from '$lib/catalogue/catalogue';
+  import { catalogue, searchCatalogue } from '#lib/catalogue/catalogue';
 
   let query = $state('');
   let activeNav = $state('Discover');
