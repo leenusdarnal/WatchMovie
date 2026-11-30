@@ -173,3 +173,30 @@ button { color: inherit; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+
+.clear-search {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  flex: 0 0 auto;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #343842;
+  color: #d9d8d5;
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.clear-search:hover {
+  background: #4b505a;
+  color: #ffffff;
+}
+
+.nav-link[aria-pressed='true'] {
+  color: var(--text);
+  border-bottom-color: var(--accent);
+}
