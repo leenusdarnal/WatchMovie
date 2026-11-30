@@ -23,11 +23,9 @@ The sample catalogue uses fictional titles and CSS artwork treatments. It is UI 
 ## Development
 
 ```sh
-npm install
+npm ci
 npm run dev
 ```
-
-When the generated `package-lock.json` has been committed, use `npm ci` for clean reproducible installs.
 
 ## Quality checks
 
@@ -43,7 +41,7 @@ npm run build
 - `src/routes` — file-based application routes.
 - `src/lib/catalogue` — typed media catalogue model and search helpers, imported through the `#lib` alias.
 - `src/app.css` — global Cinema theme and responsive styles.
-- `.github/workflows/app-ci.yml` — app checks on relevant pull requests and pushes to main.
+- `.github/workflows/app-ci.yml` — app checks on relevant pull requests and pushes to main and the scaffold branch.
 - `docs/MADE_WITH_SVELTE_RESEARCH.md` — curated Svelte ecosystem review and adoption decisions.
 
 ## Architecture boundaries
