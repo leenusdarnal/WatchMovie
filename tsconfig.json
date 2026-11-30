@@ -11,6 +11,6 @@
     "strict": true,
     "moduleResolution": "bundler"
   },
-  "include": ["src/**/*.ts", "src/**/*.js", "src/**/*.svelte", "vite.config.ts", "svelte.config.js", "eslint.config.js", "prettier.config.js"],
+  "include": ["src", "vite.config.ts", "svelte.config.js", "eslint.config.js", "prettier.config.js"],
   "exclude": ["node_modules", ".svelte-kit", "build"]
 }
