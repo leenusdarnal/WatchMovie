@@ -1,6 +1,8 @@
 import { error } from '@sveltejs/kit';
 import { catalogue } from '$lib/catalogue/catalogue';
-import type { PageServerLoad } from './$types';
+import type { EntryGenerator, PageServerLoad } from './$types';
+
+export const entries: EntryGenerator = () => catalogue.map(({ id }) => ({ id }));
 
 export const prerender = true;
 
