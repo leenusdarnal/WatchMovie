@@ -5,6 +5,7 @@ on:
     paths:
       - "src/**"
       - "static/**"
+      - "docs/**"
       - "package.json"
       - "package-lock.json"
       - "vite.config.ts"
@@ -17,6 +18,7 @@ on:
     paths:
       - "src/**"
       - "static/**"
+      - "docs/**"
       - "package.json"
       - "package-lock.json"
       - "vite.config.ts"
@@ -37,13 +39,33 @@ jobs:
     name: Type, lint, test and build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: 22.17.0
-      - name: Install pinned dependencies
-        run: npm install --no-audit --no-fund
-      - run: npm run check
-      - run: npm run lint
-      - run: npm test
-      - run: npm run build
+          node-version: 24
+
+      - name: Resolve and generate the npm lockfile
+        run: npm install --package-lock-only --no-audit --no-fund
+
+      - name: Upload generated lockfile for review
+        uses: actions/upload-artifact@v7
+        with:
+          name: watchmovie-package-lock
+          path: package-lock.json
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Install exact locked dependency tree
+        run: npm ci --no-audit --no-fund
+
+      - name: Check Svelte and TypeScript
+        run: npm run check
+
+      - name: Check formatting and lint
+        run: npm run lint
+
+      - name: Run unit tests
+        run: npm test
+
+      - name: Build production app
+        run: npm run build
