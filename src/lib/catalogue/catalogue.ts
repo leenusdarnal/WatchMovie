@@ -7,7 +7,6 @@ export type CatalogueTitle = {
   kind: MediaKind;
   genres: string[];
   synopsis: string;
-  featured?: boolean;
   artworkTone: 'amber' | 'violet' | 'teal' | 'blue' | 'rose' | 'green';
 };
 
@@ -19,7 +18,6 @@ export const catalogue: CatalogueTitle[] = [
     kind: 'movie',
     genres: ['Science fiction', 'Adventure'],
     synopsis: 'A remote signal draws a small crew toward the edge of the known world.',
-    featured: true,
     artworkTone: 'amber'
   },
   {
