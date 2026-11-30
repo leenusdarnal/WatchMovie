@@ -1,7 +1,7 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { catalogue, searchCatalogue } from '#lib/catalogue/catalogue';
-  import { parseWatchlist, serializeWatchlist, WATCHLIST_STORAGE_KEY } from '#lib/catalogue/watchlist';
+  import { catalogue, searchCatalogue } from '#lib/catalogue/catalogue.js';
+  import { parseWatchlist, serializeWatchlist, WATCHLIST_STORAGE_KEY } from '#lib/catalogue/watchlist.js';
 
   let query = $state('');
   let activeNav = $state('Discover');
